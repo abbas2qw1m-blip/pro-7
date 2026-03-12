@@ -1,0 +1,118 @@
+:root{
+ ---background-color:#7667FE;
+--border-rd-form:9px;    
+--font-size-ico:37px;
+--color-ico:#6758eb;
+--background-color-form: #e8e8e8;
+--background-color-ico:#92adfe34;
+--border-rd-ico:999px;
+font-family: sans-serif;
+--font-weight-txt:760;
+--font-size-txt:25px;
+--font-size-subtitle:16px ;
+--font-size-sub-t:14px ;
+}
+body{
+    background-color: var(---background-color);
+    align-items: center;
+    justify-content: center;
+
+    display: flex;
+    height:90vh;
+}
+form{
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 500px;
+    border-radius: var(--border-rd-form);
+    background-color: var(--background-color-form);
+}
+.email-ico{
+font-size: var(--font-size-ico);
+color: var(--color-ico);
+background-color: var(--background-color-ico);
+padding: 21px;
+margin-top:20px;
+border-radius: var(--border-rd-ico);
+}
+.txt-email{
+ font-weight: var(--font-weight-txt);
+ font-size: var(--font-size-txt);
+ margin-top: 12px;
+}
+.subtitle{
+font-size: var(--font-size-subtitle);
+margin-top: 6px;
+}
+.sub-t{
+    margin-top: 3px;
+font-size: var(--font-size-sub-t);
+}
+.inp-con{
+    display: flex;
+    align-items: center;
+   margin-top: 20px;
+    justify-content: center;
+gap: 32px;
+}
+input{
+    background-color: transparent;
+    border-radius: 9px;
+    border: solid 2px rgb(203, 201, 201);
+  height:50px;
+text-align: center;
+width: 50px;
+font-size: 30px;
+transition: .3s;
+outline: none;
+}
+input::placeholder{
+    transition: .3s;
+}
+input:focus::placeholder {
+  opacity: 0;
+}
+input:focus,
+input:valid{
+    border-color: #7667FE;
+}
+.btn{
+    margin-top: 40px;
+    outline: none;
+    border: none;
+    background: var(---background-color);
+    color: white;
+    border-radius: 9px;
+    font-size: 27px;
+    padding: 10px 165px ;
+}
+/*  */
+@media screen   and (max-width:375px) {
+    .inp-con{
+        gap: 12px;
+    }
+    .subtitle{
+        font-size: 15px;
+    }
+    .sub-t{
+        font-size: 13px;
+    }
+.btn{
+      padding: 10px 100px;
+      color: red;
+}
+}
+@media screen   and (max-width:412px) {
+.btn{
+    padding: 10px 100px ;
+}
+}
+@media screen   and (max-width:375px) {
+.btn{
+    padding: 10px 100px ;
+}
+
+
+}
